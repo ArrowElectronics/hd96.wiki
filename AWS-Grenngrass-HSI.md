@@ -13,9 +13,9 @@ Using [Microchip Trust Platform](https://www.arrow.com/en/research-and-events/vi
 [HelmsDeep96 Getting Started](https://github.com/ArrowElectronics/hd96/tree/master/hd96_standard/getting_started)
 
 [Yocto Linux Image](???)
+> HelmsDeep96 Yocto Linux Image comes preconfigured for AWS Greengrass
 
 ## Microchip AWS Greengrass Application note for ATSAMA5D2 MPU
-> HelmsDeep96 Yocto Linux Image comes preconfigured for AWS Greengrass
 
 [Link](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
 
