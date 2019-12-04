@@ -2,7 +2,7 @@
 # AWS IoT Greengrass Hardware Security Interface (HSI)
 
 * For the preprovisioned ATECC608A Trust&Go Secure Element
-* Setup the HelmsDeep96 for Greengrass following the Microchip Application Note AN3170 AWS tutorials for the ATSAMA5D2.
+* Setup the HelmsDeep96 for Greengrass - follow the Microchip Application Note AN3170 AWS tutorials for ATSAMA5D2 MPU family.
 
 ## Hardware Setup
 Using the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/arrow-development-tools)
@@ -12,8 +12,8 @@ Using [Microchip Trust Platform](https://www.arrow.com/en/research-and-events/vi
 ## Yocto Linux Image and Getting started
 [HelmsDeep96 Getting Started](https://github.com/ArrowElectronics/hd96/tree/master/hd96_standard/getting_started)
 
-[Yocto Linux Image](???)
-> HelmsDeep96 Yocto Linux Image comes preconfigured for AWS Greengrass
+[Yocto Linux Image](https://github.com/ArrowElectronics/hd96/tree/master/hd96_standard/build)
+> HelmsDeep96 Warrior v05 Yocto Linux Image comes preconfigured for AWS Greengrass v1.9.4
 
 ## Microchip AWS Greengrass Application note for ATSAMA5D2 MPU
 
