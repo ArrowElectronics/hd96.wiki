@@ -5,7 +5,7 @@
 * Setup the HelmsDeep96 for Greengrass - follow the Microchip Application Note AN3170 AWS tutorials for ATSAMA5D2 MPU family.
 
 ## Hardware Setup
-Using the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/arrow-development-tools)
+Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/arrow-development-tools)
 
 Using [Microchip Trust Platform](https://www.arrow.com/en/research-and-events/videos/trust-platform-for-the-microchip-cryptoauthentication-family) supported by ARROW Electronics
 
