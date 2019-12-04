@@ -1,7 +1,3 @@
 1. [Home](https://github.com/ArrowElectronics/hd96/wiki)
-2. [AWS Grenngrass HSI onboading](https://github.com/ArrowElectronics/hd96/wiki/AWS-Grenngrass-onboading)
-* [HD96 Getting Started](https://github.com/ArrowElectronics/hd96/tree/master/hd96_standard/getting_started)
-* [HD96 - AWS Greengrass HSI]()
+2. [AWS Grenngrass HSI onboading](https://github.com/ArrowElectronics/hd96/wiki/AWS-Grenngrass-HSI)
 3. [AWS IoT Core EmSPARK onboarding](https://github.com/ArrowElectronics/hd96/wiki/AWS-IoT-Core-onboarding)
-* [HD96 EmSPARK Getting Started]()
-* [HD96 - EmSPARK AWS IoT Core]()
