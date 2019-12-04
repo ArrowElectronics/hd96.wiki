@@ -1,8 +1,7 @@
  
-# AWS IoT Greengrass Hardware Security Interface (HSI)
+# AWS IoT Greengrass Hardware Security Interface (HSI) with ATECC608A
 
-* For the preprovisioned ATECC608A Trust&Go Secure Element
-* Setup the HelmsDeep96 for Greengrass - follow the Microchip Application Note AN3170 AWS tutorials for ATSAMA5D2 MPU family.
+To further help adding hardware secure key storage, Amazon Web Service (AWS) offers IoT Greengrass Hardware Security Integration as part of its IoT Greengrass Core software. It is an interface between the IoT Greengrass Core and a hardware secure module based on PKCS#11. The ATECC608A is used in this implementation as the hardware secure key storage to isolate private keys needed for the authentication between AWS IoT and AWS IoT Greengrass from the Linux-based system enabled with IoT Greengrass. This microprocessor-agnostic solution adds true hardware secure key storage to any Linux-based IoT products. The ATEC608a is now part of the AWS Device Qualification Program supporting AWS IoT Greengrass.
 
 ## Hardware Setup
 Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/arrow-development-tools)
