@@ -1,7 +1,7 @@
 # AWS IoT Core with EmSPARK Security
 
 ## Hardware Setup
-Buy the [HelmsDeep96 Trusted Plaform](https://www.arrow.com/en/products/hd96-trusted-platform/arrow-development-tools)
+Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/arrow-development-tools)
 
 Download the [HelmsDeep96 Image](http://seqlabs.com) containing the EmSPARK Security Suite Evalulation Kit **(requires click through free license agreement)**
 
