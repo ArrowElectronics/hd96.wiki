@@ -24,3 +24,8 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 ## Microchip Trust Platform
 
 Using [Microchip Trust Platform](https://www.arrow.com/en/research-and-events/videos/trust-platform-for-the-microchip-cryptoauthentication-family) supported by ARROW Electronics
+
+The Trust Platform from Microchip is composed of a family of pre-provisioned, pre-configured, or fully customizable secure elements. Credentials are generated inside each secure element’s boundary by leveraging our Hardware Secure Modules (HSMs) that are installed in our factories.
+
+The devices also come with hardware and software development tools to make prototyping easy and to fast track your development. Watch this video to learn about the Trust Platform’s three tiers of secure elements—Trust&GO, TrustFLEX and TrustCUSTOM—that can provide you with the options and flexibility you need to meet the requirements of your company’s security model.
+
