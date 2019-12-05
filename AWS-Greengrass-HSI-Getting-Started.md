@@ -16,7 +16,7 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 
      [HelmsDeep96 Getting Started](https://github.com/ArrowElectronics/hd96/blob/master/hd96_standard/getting_started/4060011977_HelmsDeep96_QuickStartGuide_Druck.pdf)
 
-## Getting Started with AWS Greengrass® on SAMA5D2 documentation
+## Getting Started with AWS Greengrass® on ATSAMA5D2 documentation
 
 [Link](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
 
