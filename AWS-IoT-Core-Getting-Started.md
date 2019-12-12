@@ -7,4 +7,4 @@ Download the [HelmsDeep96 Image](https://www.sequiturlabs.com/emspark-for-arrow-
 
 ## Step-by-step getting started guide with AWS IoT Core  
 [Link](http://seqlabs.com)
-> The the above HelmsDeep96 image includes the code for the AWS IoT Core example
+> The above HelmsDeep96 image includes the code for the AWS IoT Core example
