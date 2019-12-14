@@ -6,5 +6,5 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 Download the [HelmsDeep96 Image](https://www.sequiturlabs.com/emspark-for-arrow-helmsdeep96/) containing the EmSPARK Security Suite Evalulation Kit **(requires click through free license agreement)**
 
 ## Step-by-step getting started guide with AWS IoT Core  
-[Link](http://seqlabs.com)
-> The above HelmsDeep96 image includes the code for the AWS IoT Core example
+[Link](https://github.com/ArrowElectronics/hd96/blob/master/hd96_trusted_platform/getting_started/AWS_IOT_Core_HD96_GUIDE.pdf)
+> The above getting started guide includes step by step instruction for the AWS IoT Core with EmSPARK Security for HD96
