@@ -24,8 +24,8 @@ Download [Link AWS Greengrass v1.10.0 software](https://docs.aws.amazon.com/gree
 
      1. Download AWS Greengrass v1.10.1 software and copy to HD96 board
 
-     2. Here is a change that needs to be made for the "container mode" of Greengrass. Also on the HD96, change /tmp        
-        from a symbolic link to a normal directory using the following commands:
+     2. Here is a change that needs to be made for the "container mode" of Greengrass. 
+        Also on the HD96, change /tmp from a symbolic link to a normal directory using the following commands:
  
         rm -rf /tmp
         mkdir /tmp
