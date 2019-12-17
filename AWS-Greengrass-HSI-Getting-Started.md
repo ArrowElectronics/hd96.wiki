@@ -10,7 +10,7 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 1. Download the image from HD96 Github repo
 
      [Yocto Linux Image](https://github.com/ArrowElectronics/hd96/tree/master/hd96_standard/build)
-     > HelmsDeep96 Warrior v05 Yocto Linux Image comes preconfigured for AWS Greengrass v1.9.4
+     > HelmsDeep96 Warrior v06 Yocto Linux Image comes preconfigured for AWS Greengrass v1.10.0
 
 2. follow the step-by-step instruction here
 
@@ -18,7 +18,39 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 
 ## Getting Started with AWS Greengrass® on ATSAMA5D2 documentation
 
-[Link](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
+Download [Link Getting Started Guide AWS Greengrass on SAMA5D2](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
+
+Download [Link AWS Greengrass v1.10.0 software](https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab)
+
+     1. Download AWS Greengrass v1.10.1 software and copy to HD96 board
+
+     2. Here is a change that needs to be made for the "container mode" of Greengrass. Also on the HD96, change /tmp        
+        from a symbolic link to a normal directory using the following commands:
+ 
+        rm -rf /tmp
+        mkdir /tmp
+        chmod 1777 /tmp
+
+     3. Add Greengrass User / Group on HD96  
+
+        adduser -S ggc_user
+        addgroup -S ggc_group
+
+     4. When you download your credentials in your AWS account, be sure and change
+ 
+        "useSystemd" : "yes"
+        to: 
+        "useSystemd" : "no"
+        
+        Then you will see happy things from AWS:
+        
+
+
+
+
+
+     
+
 
 ## Microchip Trust Platform
 
