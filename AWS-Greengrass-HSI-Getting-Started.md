@@ -16,15 +16,15 @@ Buy the [HelmsDeep96 Standard](https://www.arrow.com/en/products/hd96-standard/a
 
      [HelmsDeep96 Getting Started](https://github.com/ArrowElectronics/hd96/blob/master/hd96_standard/getting_started/4060011977_HelmsDeep96_QuickStartGuide_Druck.pdf)
 
-## Getting Started with AWS Greengrass® on ATSAMA5D2 documentation
+## Getting Started with AWS IoT Greengrass® on ATSAMA5D2 documentation
 
-Download [Link Getting Started Guide AWS Greengrass on SAMA5D2](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
+Download [Link Getting Started Guide AWS IoT Greengrass on SAMA5D2](http://ww1.microchip.com/downloads/en/Appnotes/Getting-Started-with-AWS-Greengrass-on-SAMA5D2-Application-Note-DS00003170A.pdf)
 
-Download [Link AWS Greengrass v1.10.0 software](https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab)
+Download [Link AWS IoT Greengrass v1.10.0 software](https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab)
 
-     1. Download AWS Greengrass v1.10.1 software and copy to HD96 board
+     1. Download AWS IoT Greengrass v1.10.1 software and copy to HD96 board
 
-     2. Here is a change that needs to be made for the "container mode" of Greengrass. 
+     2. Here is a change that needs to be made for the "container mode" of AWS IoT Greengrass. 
         Also on the HD96, change /tmp from a symbolic link to a normal directory using 
         the following commands:
  
@@ -44,14 +44,6 @@ Download [Link AWS Greengrass v1.10.0 software](https://docs.aws.amazon.com/gree
         "useSystemd" : "no"
         
         Then you will see happy things from AWS:
-        
-
-
-
-
-
-     
-
 
 ## Microchip Trust Platform
 
