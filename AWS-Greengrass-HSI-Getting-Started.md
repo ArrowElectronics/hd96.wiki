@@ -22,7 +22,7 @@ Download [Link Getting Started Guide AWS IoT Greengrass on SAMA5D2](http://ww1.m
 
 Download [Link AWS IoT Greengrass v1.10.0 software](https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab)
 
-     1. Download AWS IoT Greengrass v1.10.1 software and copy to HD96 board
+     1. Download AWS IoT Greengrass v1.10.0 software and copy to HD96 board
 
      2. Here is a change that needs to be made for the "container mode" of AWS IoT Greengrass. 
         Also on the HD96, change /tmp from a symbolic link to a normal directory using 
