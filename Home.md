@@ -2,5 +2,5 @@
 
 ![HelmsDeep96](https://github.com/ArrowElectronics/hd96/blob/master/hardware_docs/pics/hd96_img.jpg)
 
-    o	Using AWS IoT Greengrass with HD96
-    o	Onboarding to Aws IoT Core with HD96
+    Using AWS IoT Greengrass with HD96
+    Onboarding to Aws IoT Core with HD96
