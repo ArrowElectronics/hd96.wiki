@@ -1,6 +1,6 @@
-# Getting started with HelmsDeep 96 and AWS IoT
+# Getting started with Shield96 and AWS IoT
 
-![HelmsDeep96](https://github.com/ArrowElectronics/hd96/blob/master/hardware_docs/pics/hd96_img.jpg)
+![Shield96](https://github.com/ArrowElectronics/hd96/blob/master/hardware_docs/pics/hd96_img.jpg)
 
-    Using AWS IoT Greengrass with HD96
-    Onboarding to Aws IoT Core with HD96
+    Using AWS IoT Greengrass with Shield96
+    Onboarding to Aws IoT Core with Shield96
